@@ -1,0 +1,42 @@
+{
+  "emotion-01": {
+    "emotion": "joy",
+    "sentiment": "positive"
+  },
+  "emotion-02": {
+    "emotion": "hope",
+    "sentiment": "positive"
+  },
+  "emotion-03": {
+    "emotion": "anger",
+    "sentiment": "negative"
+  },
+  "emotion-04": {
+    "emotion": "fear",
+    "sentiment": "negative"
+  },
+  "emotion-05": {
+    "emotion": "sadness",
+    "sentiment": "negative"
+  },
+  "emotion-06": {
+    "emotion": "frustration",
+    "sentiment": "negative"
+  },
+  "emotion-07": {
+    "emotion": "concern",
+    "sentiment": "negative"
+  },
+  "emotion-08": {
+    "emotion": "surprise",
+    "sentiment": "mixed"
+  },
+  "emotion-09": {
+    "emotion": "none",
+    "sentiment": "neutral"
+  },
+  "emotion-10": {
+    "emotion": "mixed",
+    "sentiment": "mixed"
+  }
+}

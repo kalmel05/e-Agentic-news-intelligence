@@ -1,0 +1,243 @@
+{
+  "sample-01": {
+    "classify": {
+      "category": "other",
+      "sentiment": "neutral",
+      "keywords": [
+        "library",
+        "pilot",
+        "evening hours"
+      ],
+      "emotion": "none",
+      "emotion_rationale": "The excerpt states events in factual terms without explicitly emotional language."
+    },
+    "analyze": {
+      "summary": "Rivermere will test expanded weekday library hours for six weeks. The pilot starts March 1, with visitor counts informing any permanent change.",
+      "claims": [
+        {
+          "statement": "The library announced a six-week pilot extending weekday hours until 8 p.m.",
+          "evidence": "announced a six-week pilot extending weekday hours until 8 p.m."
+        },
+        {
+          "statement": "The pilot begins March 1.",
+          "evidence": "The pilot begins March 1."
+        },
+        {
+          "statement": "Staff will track visitor counts before deciding whether to keep the change.",
+          "evidence": "Staff will track visitor counts before deciding whether to make the change permanent."
+        }
+      ],
+      "limitations": [
+        "This fictional excerpt does not establish outcomes beyond the reported statements."
+      ]
+    },
+    "generate": {
+      "variants": [
+        {
+          "style": "straight_news",
+          "text": "Rivermere Public Library announced a six-week trial of weekday hours until 8 p.m., beginning March 1. Staff will track visitor counts before deciding whether to continue the expanded hours.",
+          "claim_ids": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "style": "executive_brief",
+          "text": "Pilot: six weeks of weekday hours until 8 p.m. Start: March 1. Decision input: visitor counts.",
+          "claim_ids": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "style": "newsletter",
+          "text": "Planning a weekday library visit? Rivermere is testing later opening hours until 8 p.m. for six weeks, starting March 1. Staff will use visitor counts to decide whether to keep the change.",
+          "claim_ids": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "style": "social_post",
+          "text": "Rivermere library update: a six-week weekday evening-hours pilot starts March 1, with opening hours extended until 8 p.m.",
+          "claim_ids": [
+            0,
+            1
+          ]
+        },
+        {
+          "style": "plain_language",
+          "text": "The library will try staying open until 8 p.m. on weekdays for six weeks. It starts March 1. Staff will count visitors before deciding if the new hours should continue.",
+          "claim_ids": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    }
+  },
+  "sample-02": {
+    "classify": {
+      "category": "environment",
+      "sentiment": "neutral",
+      "keywords": [
+        "rainwater",
+        "monitoring",
+        "pilot"
+      ],
+      "emotion": "none",
+      "emotion_rationale": "The excerpt states events in factual terms without explicitly emotional language."
+    },
+    "analyze": {
+      "summary": "Westhaven installed rainwater monitors at three buildings. The city says the sensors will record tank levels hourly; no savings target has been announced.",
+      "claims": [
+        {
+          "statement": "Westhaven installed monitors at three municipal buildings.",
+          "evidence": "installed rainwater monitors at three municipal buildings"
+        },
+        {
+          "statement": "The sensors will record tank levels hourly, according to the city.",
+          "evidence": "the sensors will record tank levels every hour"
+        },
+        {
+          "statement": "Officials have not announced water savings targets.",
+          "evidence": "Officials have not announced water savings targets."
+        }
+      ],
+      "limitations": [
+        "This fictional excerpt does not establish outcomes beyond the reported statements."
+      ]
+    },
+    "generate": {
+      "variants": [
+        {
+          "style": "straight_news",
+          "text": "Westhaven installed rainwater monitors at three municipal buildings, with hourly tank readings planned, according to the city. Officials have not announced a savings target.",
+          "claim_ids": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "style": "executive_brief",
+          "text": "Deployment: three municipal buildings. Measurement: hourly tank levels, per the city. Water savings targets: not announced.",
+          "claim_ids": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "style": "newsletter",
+          "text": "A monitoring update from Westhaven: three municipal buildings now have rainwater monitors. The city says they will measure tank levels each hour.",
+          "claim_ids": [
+            0,
+            1
+          ]
+        },
+        {
+          "style": "social_post",
+          "text": "Westhaven adds rainwater monitors at three municipal buildings. The city says hourly readings are planned; no water savings target has been announced.",
+          "claim_ids": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "style": "plain_language",
+          "text": "Three city buildings now have devices to check how much rainwater is in their tanks. The city says the devices will check every hour. Officials have not said how much water they expect to save.",
+          "claim_ids": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    }
+  },
+  "sample-03": {
+    "classify": {
+      "category": "other",
+      "sentiment": "neutral",
+      "keywords": [
+        "reopening",
+        "repairs",
+        "community center"
+      ],
+      "emotion": "none",
+      "emotion_rationale": "The excerpt states events in factual terms without explicitly emotional language."
+    },
+    "analyze": {
+      "summary": "Meadowbridge Community Center delayed reopening after inspectors requested additional electrical work. Management will announce a new date after another inspection.",
+      "claims": [
+        {
+          "statement": "The center delayed reopening for additional electrical repairs.",
+          "evidence": "postponed its reopening after inspectors requested additional electrical repairs"
+        },
+        {
+          "statement": "Management said a new date would be announced after another inspection.",
+          "evidence": "a revised reopening date would be announced after another inspection"
+        },
+        {
+          "statement": "No injuries were reported.",
+          "evidence": "No injuries were reported."
+        }
+      ],
+      "limitations": [
+        "This fictional excerpt does not establish outcomes beyond the reported statements."
+      ]
+    },
+    "generate": {
+      "variants": [
+        {
+          "style": "straight_news",
+          "text": "Meadowbridge Community Center postponed reopening after inspectors requested more electrical repairs. Management said it would announce a revised date following another inspection. No injuries were reported.",
+          "claim_ids": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "style": "executive_brief",
+          "text": "Status: reopening postponed. Blocker: additional electrical repairs. Next milestone: another inspection, after which management says it will announce a new date.",
+          "claim_ids": [
+            0,
+            1
+          ]
+        },
+        {
+          "style": "newsletter",
+          "text": "If you are planning a visit to Meadowbridge Community Center, its reopening has been delayed for more electrical work. Management says to expect a revised date after another inspection.",
+          "claim_ids": [
+            0,
+            1
+          ]
+        },
+        {
+          "style": "social_post",
+          "text": "Meadowbridge Community Center reopening is delayed for electrical repairs. Management says a new date will follow another inspection.",
+          "claim_ids": [
+            0,
+            1
+          ]
+        },
+        {
+          "style": "plain_language",
+          "text": "The community center will open later than planned because it needs more electrical repairs. Management says it will announce a new date after another inspection. No one was reported injured.",
+          "claim_ids": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    }
+  }
+}

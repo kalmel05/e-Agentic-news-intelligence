@@ -1,0 +1,82 @@
+[
+  {
+    "id": "emotion-01",
+    "title": "Fictional benchmark case 01",
+    "source": "Synthetic evaluation text",
+    "url": "https://example.org/evaluation/emotion-01",
+    "excerpt": "The team celebrated its championship victory. Fans cheered with delight as the players lifted the trophy.",
+    "published": ""
+  },
+  {
+    "id": "emotion-02",
+    "title": "Fictional benchmark case 02",
+    "source": "Synthetic evaluation text",
+    "url": "https://example.org/evaluation/emotion-02",
+    "excerpt": "In a fictional editorial, the author expresses hope that a new scholarship will open doors for students who have struggled to afford tuition.",
+    "published": ""
+  },
+  {
+    "id": "emotion-03",
+    "title": "Fictional benchmark case 03",
+    "source": "Synthetic evaluation text",
+    "url": "https://example.org/evaluation/emotion-03",
+    "excerpt": "The fictional columnist called the broken promises outrageous and said residents were furious about the decision.",
+    "published": ""
+  },
+  {
+    "id": "emotion-04",
+    "title": "Fictional benchmark case 04",
+    "source": "Synthetic evaluation text",
+    "url": "https://example.org/evaluation/emotion-04",
+    "excerpt": "The fictional diary describes terrified residents fearing for their immediate safety as a storm approaches.",
+    "published": ""
+  },
+  {
+    "id": "emotion-05",
+    "title": "Fictional benchmark case 05",
+    "source": "Synthetic evaluation text",
+    "url": "https://example.org/evaluation/emotion-05",
+    "excerpt": "A fictional writer described deep sadness over the closing of a beloved neighborhood theater.",
+    "published": ""
+  },
+  {
+    "id": "emotion-06",
+    "title": "Fictional benchmark case 06",
+    "source": "Synthetic evaluation text",
+    "url": "https://example.org/evaluation/emotion-06",
+    "excerpt": "The fictional commuter expressed frustration with repeated delays and said the latest cancellation was exhausting.",
+    "published": ""
+  },
+  {
+    "id": "emotion-07",
+    "title": "Fictional benchmark case 07",
+    "source": "Synthetic evaluation text",
+    "url": "https://example.org/evaluation/emotion-07",
+    "excerpt": "A fictional editorial voiced concern that a decline in library funding could reduce access to learning resources.",
+    "published": ""
+  },
+  {
+    "id": "emotion-08",
+    "title": "Fictional benchmark case 08",
+    "source": "Synthetic evaluation text",
+    "url": "https://example.org/evaluation/emotion-08",
+    "excerpt": "A fictional columnist expressed surprise at an unexpected award result, which brought both praise and criticism.",
+    "published": ""
+  },
+  {
+    "id": "emotion-09",
+    "title": "Fictional benchmark case 09",
+    "source": "Synthetic evaluation text",
+    "url": "https://example.org/evaluation/emotion-09",
+    "excerpt": "The fictional city council scheduled its next meeting for Tuesday at 6 p.m. The agenda is available online.",
+    "published": ""
+  },
+  {
+    "id": "emotion-10",
+    "title": "Fictional benchmark case 10",
+    "source": "Synthetic evaluation text",
+    "url": "https://example.org/evaluation/emotion-10",
+    "excerpt": "In a fictional farewell letter, the writer described joy about an upcoming opportunity and sadness about leaving friends behind.",
+    "published": ""
+  }
+]

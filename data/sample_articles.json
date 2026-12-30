@@ -1,0 +1,26 @@
+[
+  {
+    "id": "sample-01",
+    "title": "Rivermere library pilots evening hours",
+    "source": "Synthetic Newsroom (fictional)",
+    "url": "https://example.org/news/sample-01",
+    "excerpt": "The fictional Rivermere Public Library announced a six-week pilot extending weekday hours until 8 p.m. The pilot begins March 1. Staff will track visitor counts before deciding whether to make the change permanent.",
+    "published": "2026-02-01"
+  },
+  {
+    "id": "sample-02",
+    "title": "Westhaven installs rainwater monitors",
+    "source": "Synthetic Newsroom (fictional)",
+    "url": "https://example.org/news/sample-02",
+    "excerpt": "The fictional city of Westhaven installed rainwater monitors at three municipal buildings. The city said the sensors will record tank levels every hour. Officials have not announced water savings targets.",
+    "published": "2026-02-01"
+  },
+  {
+    "id": "sample-03",
+    "title": "Meadowbridge repairs delay reopening",
+    "source": "Synthetic Newsroom (fictional)",
+    "url": "https://example.org/news/sample-03",
+    "excerpt": "The fictional Meadowbridge Community Center postponed its reopening after inspectors requested additional electrical repairs. Management said a revised reopening date would be announced after another inspection. No injuries were reported.",
+    "published": "2026-02-01"
+  }
+]
